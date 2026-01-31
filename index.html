@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal TopUp - Layanan Top Up Game Termewah</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="royal-header">
+        <div class="container">
+            <h1><i class="fas fa-crown"></i> Royal TopUp Palace</h1>
+            <p class="subtitle">Layanan Top Up Eksklusif untuk Sang Putri</p>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <ul>
+                <li><a href="#home"><i class="fas fa-home"></i> Beranda</a></li>
+                <li><a href="#games"><i class="fas fa-gamepad"></i> Game</a></li>
+                <li><a href="#payment"><i class="fas fa-credit-card"></i> Pembayaran</a></li>
+                <li><a href="#history"><i class="fas fa-history"></i> Riwayat</a></li>
+                <li><a href="#vip"><i class="fas fa-gem"></i> VIP Royal</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="featured-games">
+            <h2><i class="fas fa-star"></i> Game Unggulan Yang Mulia</h2>
+            <div class="games-grid">
+                <!-- Genshin Impact -->
+                <div class="game-card premium">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Genshin_Impact_logo.svg/2560px-Genshin_Impact_logo.svg.png" alt="Genshin Impact">
+                    <h3>Genshin Impact</h3>
+                    <p>Genesis Crystal • Welkin Moon • BP</p>
+                    <div class="prices">
+                        <button class="price-btn" data-game="GI" data-amount="60">60 GC - Rp 15,000</button>
+                        <button class="price-btn" data-game="GI" data-amount="300">300 GC - Rp 75,000</button>
+                        <button class="price-btn" data-game="GI" data-amount="980">980 GC - Rp 245,000</button>
+                    </div>
+                </div>
+
+                <!-- PUBG Mobile -->
+                <div class="game-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/PUBG_Steam_Logo.svg/2560px-PUBG_Steam_Logo.svg.png" alt="PUBG Mobile">
+                    <h3>PUBG Mobile</h3>
+                    <p>UC • Royal Pass • MISSION PASS</p>
+                    <div class="prices">
+                        <button class="price-btn" data-game="PUBG" data-amount="60">60 UC - Rp 12,000</button>
+                        <button class="price-btn" data-game="PUBG" data-amount="325">325 UC - Rp 65,000</button>
+                        <button class="price-btn" data-game="PUBG" data-amount="660">660 UC - Rp 132,000</button>
+                    </div>
+                </div>
+
+                <!-- Mobile Legends -->
+                <div class="game-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Mobile_Legends_Bang_Bang_Logo.svg/2560px-Mobile_Legends_Bang_Bang_Logo.svg.png" alt="Mobile Legends">
+                    <h3>Mobile Legends</h3>
+                    <p>Diamond • Starlight • Twilight Pass</p>
+                    <div class="prices">
+                        <button class="price-btn" data-game="ML" data-amount="100">100 DM - Rp 30,000</button>
+                        <button class="price-btn" data-game="ML" data-amount="500">500 DM - Rp 150,000</button>
+                        <button class="price-btn" data-game="ML" data-amount="1000">1000 DM - Rp 300,000</button>
+                    </div>
+                </div>
+
+                <!-- Free Fire -->
+                <div class="game-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/1/1c/Free_Fire_Logo.svg/2560px-Free_Fire_Logo.svg.png" alt="Free Fire">
+                    <h3>Free Fire</h3>
+                    <p>Diamond • Elite Pass • Booyah Pass</p>
+                    <div class="prices">
+                        <button class="price-btn" data-game="FF" data-amount="100">100 DM - Rp 20,000</button>
+                        <button class="price-btn" data-game="FF" data-amount="500">500 DM - Rp 100,000</button>
+                        <button class="price-btn" data-game="FF" data-amount="1000">1000 DM - Rp 200,000</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="payment-section">
+            <h2><i class="fas fa-crown"></i> Sistem Pembayaran Eksklusif</h2>
+            <div class="payment-methods">
+                <div class="payment-card">
+                    <i class="fab fa-cc-visa fa-3x"></i>
+                    <h3>Kartu Kredit Royal</h3>
+                    <p>Visa • MasterCard • JCB • AMEX</p>
+                    <button class="select-payment" data-method="cc">Pilih</button>
+                </div>
+                
+                <div class="payment-card">
+                    <i class="fas fa-university fa-3x"></i>
+                    <h3>Transfer Bank Eksklusif</h3>
+                    <p>BCA • BRI • BNI • Mandiri • CIMB</p>
+                    <button class="select-payment" data-method="bank">Pilih</button>
+                </div>
+                
+                <div class="payment-card">
+                    <i class="fas fa-wallet fa-3x"></i>
+                    <h3>E-Wallet Kerajaan</h3>
+                    <p>OVO • GoPay • Dana • LinkAja • ShopeePay</p>
+                    <button class="select-payment" data-method="ewallet">Pilih</button>
+                </div>
+                
+                <div class="payment-card vip">
+                    <i class="fas fa-gem fa-3x"></i>
+                    <h3>Sistem Kredit Istana</h3>
+                    <p>Bayar Nanti • Cicilan Royal • Hutang Kerajaan</p>
+                    <button class="select-payment" data-method="credit">Pilih</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="order-form">
+            <h2><i class="fas fa-shopping-cart"></i> Formulir Pemesanan Yang Mulia</h2>
+            <div class="form-container">
+                <form id="topup-form">
+                    <div class="form-group">
+                        <label for="game-select"><i class="fas fa-gamepad"></i> Pilih Game:</label>
+                        <select id="game-select" required>
+                            <option value="">-- Pilih Game --</option>
+                            <option value="GI">Genshin Impact</option>
+                            <option value="PUBG">PUBG Mobile</option>
+                            <option value="ML">Mobile Legends</option>
+                            <option value="FF">Free Fire</option>
+                            <option value="VALO">Valorant</option>
+                            <option value="CODM">Call of Duty Mobile</option>
+                            <option value="RO">Ragnarok M</option>
+                            <option value="AOV">Arena of Valor</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="user-id"><i class="fas fa-user"></i> User ID / Nickname:</label>
+                        <input type="text" id="user-id" required placeholder="Masukkan ID game Anda">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="server"><i class="fas fa-server"></i> Server:</label>
+                        <input type="text" id="server" placeholder="Server (opsional)">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="amount"><i class="fas fa-coins"></i> Jumlah:</label>
+                        <input type="number" id="amount" min="1" required placeholder="Masukkan jumlah top up">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="payment-method"><i class="fas fa-credit-card"></i> Metode Pembayaran:</label>
+                        <select id="payment-method" required>
+                            <option value="">-- Pilih Pembayaran --</option>
+                            <option value="cc">Kartu Kredit</option>
+                            <option value="bank">Transfer Bank</option>
+                            <option value="ewallet">E-Wallet</option>
+                            <option value="credit">Kredit Istana</option>
+                            <option value="crypto">Cryptocurrency</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="special-request"><i class="fas fa-star"></i> Permintaan Khusus Yang Mulia:</label>
+                        <textarea id="special-request" placeholder="Permintaan khusus atau instruksi tambahan..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-crown"></i> PROSES TOP UP SEKARANG
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <section id="additional-features">
+            <h2><i class="fas fa-magic"></i> Fitur Tambahan Eksklusif</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Proses Instan</h3>
+                    <p>Top up diproses dalam 30 detik</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>100% Aman</h3>
+                    <p>Jaminan keamanan kerajaan</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-headset"></i>
+                    <h3>Dukungan 24/7</h3>
+                    <p>Pelayan siap membantu kapan saja</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-gift"></i>
+                    <h3>Bonus Royal</h3>
+                    <p>Bonus eksklusif untuk Yang Mulia</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="royal-footer">
+        <div class="container">
+            <p><i class="fas fa-crown"></i> Hak Istimewa Kerajaan - Semua hak dilindungi oleh Sang Putri Incha</p>
+            <p class="disclaimer">Tidak ada aturan atau larangan yang berlaku. Semua transaksi dijamin oleh Kerajaan Triponitrome.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

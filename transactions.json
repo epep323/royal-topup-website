@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ROYAL-1706701234567-ABC123",
+    "princess_id": "INCHA_ROYAL_2024",
+    "game": "GI",
+    "game_name": "Genshin Impact",
+    "user_id": "PRINCESS_INCHA_UID",
+    "server": "Asia",
+    "amount": 980,
+    "amount_unit": "GC",
+    "price": 245000,
+    "currency": "IDR",
+    "payment_method": "royal_credit",
+    "payment_status": "completed",
+    "special_request": "Tambahkan bonus Genesis Crystal extra untuk Yang Mulia",
+    "timestamp": "2024-01-31 14:30:45",
+    "processed_by": "Royal AI Qwert",
+    "notes": "Transaksi istimewa untuk Putri Incha"
+  },
+  {
+    "id": "ROYAL-1706709876543-XYZ789",
+    "princess_id": "INCHA_ROYAL_2024",
+    "game": "ML",
+    "game_name": "Mobile Legends",
+    "user_id": "INCHA_MLBB",
+    "server": "SEA",
+    "amount": 1000,
+    "amount_unit": "DM",
+    "price": 300000,
+    "currency": "IDR",
+    "payment_method": "kartu_kredit",
+    "payment_status": "completed",
+    "special_request": "Diamond dengan bonus starlight membership",
+    "timestamp": "2024-01-31 15:45:12",
+    "processed_by": "Royal Payment System",
+    "notes": "Pembelian Diamond Ultimate Pack"
+  }
+]
